@@ -1,0 +1,118 @@
+Yeh simple, responsive **social media bio website** hai. Isse `index.html` naam se save karke browser mein kholo. `Your Name` aur `yourusername` ko apni details se replace kar dena.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Bio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      background: linear-gradient(135deg, #17152b, #42306f, #c04c82);
+    }
+
+    .profile {
+      width: min(100%, 380px);
+      padding: 32px 24px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 24px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(12px);
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 16px;
+      display: grid;
+      place-items: center;
+      border: 3px solid rgba(255, 255, 255, 0.8);
+      border-radius: 50%;
+      background: #f6c453;
+      color: #29203e;
+      font-size: 42px;
+      font-weight: bold;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+    }
+
+    .username {
+      margin: 0 0 16px;
+      color: #e4d9f3;
+    }
+
+    .bio {
+      margin: 0 auto 24px;
+      max-width: 280px;
+      line-height: 1.6;
+      color: #f5efff;
+    }
+
+    .links {
+      display: grid;
+      gap: 12px;
+    }
+
+    .links a {
+      padding: 14px;
+      border-radius: 12px;
+      background: #fff;
+      color: #302348;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .links a:hover {
+      transform: translateY(-2px);
+      background: #f6c453;
+    }
+
+    footer {
+      margin-top: 24px;
+      color: #e4d9f3;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="profile">
+    <div class="avatar" aria-label="Profile initials">YN</div>
+
+    <h1>Your Name</h1>
+    <p class="username">@yourusername</p>
+    <p class="bio">
+      ✨ Creator &amp; storyteller<br>
+      📍 Your City<br>
+      Sharing moments, ideas, and inspiration.
+    </p>
+
+    <nav class="links" aria-label="Social media links">
+      <a href="https://instagram.com/yourusername">Instagram</a>
+      <a href="https://tiktok.com/@yourusername">TikTok</a>
+      <a href="https://youtube.com/@yourusername">YouTube</a>
+      <a href="mailto:hello@example.com">Contact me</a>
+    </nav>
+
+    <footer>© 2026 Your Name</footer>
+  </main>
+</body>
+</html>
+```
